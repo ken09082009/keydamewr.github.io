@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "My Facebook Auto Report Tool",
+  "version": "1.0",
+  "description": "Tự động report profile Facebook theo key và thiết bị, thuộc quyền sở hữu của tôi.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
