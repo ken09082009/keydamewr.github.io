@@ -1,4 +1,4 @@
-const keyURL = "https://raw.githubusercontent.com/bao30102005/keys_dame/main/keys.json";
+const keyURL = "https://github.com/ken09082009/keydamewr.github.io/blob/main/key.json";
 
 const startBtn = document.getElementById('startBtn');
 const keyInput = document.getElementById('keyInput');
